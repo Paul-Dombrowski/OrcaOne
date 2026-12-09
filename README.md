@@ -16,6 +16,7 @@ OLED-Menü und zusätzlich fernsteuerbar über eine Weboberfläche am Smartphone
 | **NFC/RFID** (PN532) | Tags lesen, schreiben, klonen |
 | **Infrarot** (KY-022 Empfänger / KY-005 Sender) | IR-Signale aufnehmen und erneut senden (Replay) |
 | **2,4 GHz** (NRF24L01+) | Störsender-Modul (rechtlich abgestimmt, nur im freigegebenen Rahmen) |
+| **5 GHz WLAN** (ESP32-C5, Co-Prozessor) | 5-GHz-Scan & Monitormode über ein zweites Funk-Board, per UART angebunden (Modul `wifi5`) |
 | **Bedienung** | Drehgeber + 1,3" OLED-Menü lokal |
 | **Fernsteuerung** | Weboberfläche am Handy über WLAN-Hotspot des ESP32 |
 

@@ -9,11 +9,13 @@
 // ============================================================================
 
 // ============================================================================
-//  ACHTUNG BOARD: ESP32 D1 R32 (Uno-Formfaktor).
-//  Die Pin-Nummern unten stammen noch vom 30-Pin-DevKit und sind fuer das
-//  D1 R32 NICHT verifiziert. Vor dem Hardware-Aufbau gegen die D1-R32-
-//  Pinbelegung pruefen (docs/hardware/pinbelegung.md). Board-Wechsel spaeter =
-//  nur Werte in DIESER Datei aendern, sonst nirgendwo.
+//  ACHTUNG BOARD: ESP32-WROOM (DevKit, 30/38-Pin).
+//  Die Pin-Nummern unten sind die ueblichen DevKit-GPIOs und passen zum WROOM-
+//  DevKit - vor dem Hardware-Aufbau trotzdem gegen das konkrete Board pruefen
+//  (docs/hardware/pinbelegung.md). Board-Wechsel spaeter = nur Werte in DIESER
+//  Datei aendern, sonst nirgendwo.
+//  Hinweis: Der WROOM ist 2,4-GHz-only. 5 GHz macht ein separater ESP32-C5
+//  (Modul wifi5, per UART - siehe Block "WiFi5" weiter unten).
 // ============================================================================
 
 // ---- WLAN: der ESP32 macht einen eigenen Hotspot auf (kein Internet noetig) ----
@@ -77,6 +79,18 @@
 // dann instabil/schwaecher. In dem Fall RF24_PA_HIGH oder _LOW testen - oft real
 // besser. Werte: RF24_PA_MIN / RF24_PA_LOW / RF24_PA_HIGH / RF24_PA_MAX.
 #define JAM_PA_LEVEL   RF24_PA_MAX
+
+// ---- WiFi5: 5-GHz-Co-Prozessor ESP32-C5 (UART) ----
+// Der WROOM kann kein 5 GHz. Ein ESP32-C5 uebernimmt das 5-GHz-Funkteil und
+// haengt per UART am WROOM (Modul wifi5). GPIO32/33 sind frei; die Standard-
+// UART2-Pins 16/17 sind durch SD-CS/NRF24-CE belegt -> Serial2 wird im Modul
+// auf diese Pins umgeroutet. NICHT GPIO1/3 nehmen (= Serial Monitor/Konsole).
+#define PIN_WIFI5_RX           33   // WROOM empfaengt  <- C5 TX
+#define PIN_WIFI5_TX           32   // WROOM sendet     -> C5 RX
+#define WIFI5_UART_BAUD    115200   // Baudrate der UART-Leitung zum C5
+#define WIFI5_HELLO_TIMEOUT_MS 3000 // so lange auf 1. Lebenszeichen des C5 warten
+#define WIFI5_RX_MAX          256   // max. Zeilenlaenge vom C5 (laenger -> verwerfen)
+#define WIFI5_DEFAULT_CHANNEL  36   // UNII-1 (DFS-frei); siehe modules/wifi5/README.md
 
 // ---- Micro-SD (Add-on, SPI, teilt Bus mit NRF24; eigener CS-Pin) ----
 // Vom Speicher-Dienst (storage/) genutzt. Muss ein ANDERER Pin sein als

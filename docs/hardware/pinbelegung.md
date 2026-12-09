@@ -5,10 +5,13 @@
 > [`../../firmware/src/config.h`](../../firmware/src/config.h) anpassen — dort
 > stehen dieselben Werte als `#define`.
 
-**Board: ESP32 D1 R32** (Uno-Formfaktor). ⚠️ Die Pin-Nummern unten stammen noch vom
-30-Pin-DevKit und sind für das D1 R32 **nicht verifiziert** — vor dem Aufbau gegen
-die D1-R32-Pinbelegung prüfen und in `config.h` korrigieren. Alle Module an
+**Board: ESP32-WROOM (DevKit, 30/38-Pin).** Die Pin-Nummern unten sind die üblichen
+DevKit-GPIOs und passen zum WROOM-DevKit — vor dem Aufbau trotzdem gegen das konkrete
+Board prüfen und bei Abweichung in `config.h` korrigieren. Alle Module an
 **3,3 V** und gemeinsame **GND**.
+
+> **5 GHz:** Der WROOM ist 2,4-GHz-only. 5 GHz übernimmt ein separater **ESP32-C5**
+> als Co-Prozessor (Modul `wifi5`, per UART — siehe eigener Abschnitt unten).
 
 ## I2C-Bus (geteilt: OLED + PN532)
 
@@ -46,6 +49,22 @@ die D1-R32-Pinbelegung prüfen und in `config.h` korrigieren. Alle Module an
 | CE   | GPIO17 |
 | CSN  | GPIO5 |
 
+## ESP32-C5 (5 GHz) — UART-Anbindung
+
+Der ESP32-C5 hängt als Co-Prozessor per UART am WROOM (Modul `wifi5`). GPIO32/33
+sind frei; die Standard-UART2-Pins 16/17 sind durch SD-CS/NRF24-CE belegt, daher
+wird `Serial2` im Modul auf 32/33 umgeroutet. **Nicht** GPIO1/3 verwenden (= USB-
+Serial/Konsole).
+
+| Signal (WROOM-Sicht) | ESP32-Pin (WROOM) | geht an C5 |
+|---|---|---|
+| TX (WROOM → C5) | GPIO32 | C5-RX |
+| RX (WROOM ← C5) | GPIO33 | C5-TX |
+| GND | GND | GND (**Pflicht**, gemeinsame Masse) |
+
+> Die C5-seitigen Pins stehen in der C5-Firmware (`firmware-c5/`) und hängen vom
+> verwendeten C5-Board ab. Baudrate 115200 8N1 (`WIFI5_UART_BAUD` in `config.h`).
+
 ## Belegte Pins — Übersicht
 
 | GPIO | Verwendung |
@@ -61,6 +80,8 @@ die D1-R32-Pinbelegung prüfen und in `config.h` korrigieren. Alle Module an
 | 25 | Encoder CLK |
 | 26 | Encoder DT |
 | 27 | Encoder SW |
+| 32 | UART-TX → ESP32-C5 (5 GHz) |
+| 33 | UART-RX ← ESP32-C5 (5 GHz) |
 | 34 | IR-Empfänger |
 
 > Hinweis: GPIO34 hat keinen internen Pull-up (für den IR-Empfänger ok). GPIO5

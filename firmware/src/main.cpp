@@ -26,6 +26,7 @@
 #include "modules/nfc/NfcModule.h"
 #include "modules/ir/IrModule.h"
 #include "modules/jammer/Jammer.h"
+#include "modules/wifi5/Wifi5Module.h"
 
 // --- Globale Objekte (ein Exemplar pro Modul) ---
 DisplayModule display;
@@ -33,9 +34,10 @@ InputModule   input;
 NfcModule     nfc;
 IrModule      ir;
 JammerModule  jammer;
+Wifi5Module   wifi5;   // 5-GHz-Co-Prozessor (ESP32-C5) per UART
 
 // Alle Module in EINER Liste, damit setup()/loop() sie einheitlich durchlaufen.
-Module* modules[] = {&display, &input, &nfc, &ir, &jammer};
+Module* modules[] = {&display, &input, &nfc, &ir, &jammer, &wifi5};
 static const size_t MODULE_COUNT = sizeof(modules) / sizeof(modules[0]);
 
 CommandRouter router;  // ein Weg fuer alle Befehle
