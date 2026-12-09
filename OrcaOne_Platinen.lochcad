@@ -8,8 +8,8 @@
   "orcaone"
  ],
  "notes": [],
- "createdAt": "2026-12-09T10:13:27.555183Z",
- "updatedAt": "2026-12-09T10:13:27.555183Z",
+ "createdAt": "2026-12-09T22:31:46.200916Z",
+ "updatedAt": "2026-12-09T22:31:46.200916Z",
  "schematic": {
   "sheets": [
    {
@@ -42,7 +42,7 @@
    "name": "ESP32 DevKitC 38-Pin (25,4 mm)",
    "prefix": "U",
    "category": "OrcaOne",
-   "description": "DevKitC V4 2x19, Reihenabstand 25,4 mm (10 Raster)",
+   "description": "Modul 27,9 x 54,4 mm, H ca. 13 mm; Antenne oben ueber Pin 1, USB unten; X-Pads = nur Umrissmarken, nicht anschliessen | DevKitC V4 2x19, Reihenabstand 25,4 mm (10 Raster)",
    "symbol": {
     "graphics": [
      {
@@ -487,7 +487,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 2
       },
       "shape": "square"
      },
@@ -495,7 +495,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 3
       },
       "shape": "circle"
      },
@@ -503,7 +503,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 4
       },
       "shape": "circle"
      },
@@ -511,7 +511,7 @@
       "number": "4",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 5
       },
       "shape": "circle"
      },
@@ -519,7 +519,7 @@
       "number": "5",
       "gridPosition": {
        "col": 0,
-       "row": 4
+       "row": 6
       },
       "shape": "circle"
      },
@@ -527,7 +527,7 @@
       "number": "6",
       "gridPosition": {
        "col": 0,
-       "row": 5
+       "row": 7
       },
       "shape": "circle"
      },
@@ -535,7 +535,7 @@
       "number": "7",
       "gridPosition": {
        "col": 0,
-       "row": 6
+       "row": 8
       },
       "shape": "circle"
      },
@@ -543,7 +543,7 @@
       "number": "8",
       "gridPosition": {
        "col": 0,
-       "row": 7
+       "row": 9
       },
       "shape": "circle"
      },
@@ -551,7 +551,7 @@
       "number": "9",
       "gridPosition": {
        "col": 0,
-       "row": 8
+       "row": 10
       },
       "shape": "circle"
      },
@@ -559,7 +559,7 @@
       "number": "10",
       "gridPosition": {
        "col": 0,
-       "row": 9
+       "row": 11
       },
       "shape": "circle"
      },
@@ -567,7 +567,7 @@
       "number": "11",
       "gridPosition": {
        "col": 0,
-       "row": 10
+       "row": 12
       },
       "shape": "circle"
      },
@@ -575,7 +575,7 @@
       "number": "12",
       "gridPosition": {
        "col": 0,
-       "row": 11
+       "row": 13
       },
       "shape": "circle"
      },
@@ -583,7 +583,7 @@
       "number": "13",
       "gridPosition": {
        "col": 0,
-       "row": 12
+       "row": 14
       },
       "shape": "circle"
      },
@@ -591,7 +591,7 @@
       "number": "14",
       "gridPosition": {
        "col": 0,
-       "row": 13
+       "row": 15
       },
       "shape": "circle"
      },
@@ -599,7 +599,7 @@
       "number": "15",
       "gridPosition": {
        "col": 0,
-       "row": 14
+       "row": 16
       },
       "shape": "circle"
      },
@@ -607,7 +607,7 @@
       "number": "16",
       "gridPosition": {
        "col": 0,
-       "row": 15
+       "row": 17
       },
       "shape": "circle"
      },
@@ -615,7 +615,7 @@
       "number": "17",
       "gridPosition": {
        "col": 0,
-       "row": 16
+       "row": 18
       },
       "shape": "circle"
      },
@@ -623,7 +623,7 @@
       "number": "18",
       "gridPosition": {
        "col": 0,
-       "row": 17
+       "row": 19
       },
       "shape": "circle"
      },
@@ -631,7 +631,7 @@
       "number": "19",
       "gridPosition": {
        "col": 0,
-       "row": 18
+       "row": 20
       },
       "shape": "circle"
      },
@@ -639,7 +639,7 @@
       "number": "20",
       "gridPosition": {
        "col": 10,
-       "row": 0
+       "row": 2
       },
       "shape": "circle"
      },
@@ -647,7 +647,7 @@
       "number": "21",
       "gridPosition": {
        "col": 10,
-       "row": 1
+       "row": 3
       },
       "shape": "circle"
      },
@@ -655,7 +655,7 @@
       "number": "22",
       "gridPosition": {
        "col": 10,
-       "row": 2
+       "row": 4
       },
       "shape": "circle"
      },
@@ -663,7 +663,7 @@
       "number": "23",
       "gridPosition": {
        "col": 10,
-       "row": 3
+       "row": 5
       },
       "shape": "circle"
      },
@@ -671,7 +671,7 @@
       "number": "24",
       "gridPosition": {
        "col": 10,
-       "row": 4
+       "row": 6
       },
       "shape": "circle"
      },
@@ -679,7 +679,7 @@
       "number": "25",
       "gridPosition": {
        "col": 10,
-       "row": 5
+       "row": 7
       },
       "shape": "circle"
      },
@@ -687,7 +687,7 @@
       "number": "26",
       "gridPosition": {
        "col": 10,
-       "row": 6
+       "row": 8
       },
       "shape": "circle"
      },
@@ -695,7 +695,7 @@
       "number": "27",
       "gridPosition": {
        "col": 10,
-       "row": 7
+       "row": 9
       },
       "shape": "circle"
      },
@@ -703,7 +703,7 @@
       "number": "28",
       "gridPosition": {
        "col": 10,
-       "row": 8
+       "row": 10
       },
       "shape": "circle"
      },
@@ -711,7 +711,7 @@
       "number": "29",
       "gridPosition": {
        "col": 10,
-       "row": 9
+       "row": 11
       },
       "shape": "circle"
      },
@@ -719,7 +719,7 @@
       "number": "30",
       "gridPosition": {
        "col": 10,
-       "row": 10
+       "row": 12
       },
       "shape": "circle"
      },
@@ -727,7 +727,7 @@
       "number": "31",
       "gridPosition": {
        "col": 10,
-       "row": 11
+       "row": 13
       },
       "shape": "circle"
      },
@@ -735,7 +735,7 @@
       "number": "32",
       "gridPosition": {
        "col": 10,
-       "row": 12
+       "row": 14
       },
       "shape": "circle"
      },
@@ -743,7 +743,7 @@
       "number": "33",
       "gridPosition": {
        "col": 10,
-       "row": 13
+       "row": 15
       },
       "shape": "circle"
      },
@@ -751,7 +751,7 @@
       "number": "34",
       "gridPosition": {
        "col": 10,
-       "row": 14
+       "row": 16
       },
       "shape": "circle"
      },
@@ -759,7 +759,7 @@
       "number": "35",
       "gridPosition": {
        "col": 10,
-       "row": 15
+       "row": 17
       },
       "shape": "circle"
      },
@@ -767,7 +767,7 @@
       "number": "36",
       "gridPosition": {
        "col": 10,
-       "row": 16
+       "row": 18
       },
       "shape": "circle"
      },
@@ -775,7 +775,7 @@
       "number": "37",
       "gridPosition": {
        "col": 10,
-       "row": 17
+       "row": 19
       },
       "shape": "circle"
      },
@@ -783,7 +783,23 @@
       "number": "38",
       "gridPosition": {
        "col": 10,
-       "row": 18
+       "row": 20
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 5,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 5,
+       "row": 21
       },
       "shape": "circle"
      }
@@ -797,13 +813,13 @@
       },
       "end": {
        "col": 10,
-       "row": 18
+       "row": 21
       }
      }
     ],
     "spanHoles": {
      "col": 11,
-     "row": 19
+     "row": 22
     }
    },
    "model3d": {
@@ -863,22 +879,22 @@
    "isBuiltIn": false
   },
   {
-   "id": "orca_esp32_38_narrow",
-   "name": "ESP32 38-Pin Klon (22,86 mm)",
+   "id": "orca_esp32c5_zero",
+   "name": "ESP32-C5-Zero (Waveshare, 5 GHz)",
    "prefix": "U",
    "category": "OrcaOne",
-   "description": "38-Pin-Klon 2x19, Reihenabstand 22,86 mm (9 Raster)",
+   "description": "Modul 18 x 28 mm; USB-C an der Pin-1-Kante, Antenne/IPEX an der Gegenseite; X-Pads = nur Umrissmarken, nicht anschliessen | Waveshare 2x9, Reihenabstand 15,24 mm (6 Raster); GP23-28 nur Rueckseitenpads",
    "symbol": {
     "graphics": [
      {
       "type": "rectangle",
       "start": {
        "x": -60,
-       "y": -210
+       "y": -110
       },
       "end": {
        "x": 60,
-       "y": 210
+       "y": 110
       },
       "stroke": "#2176B7",
       "strokeWidth": 2
@@ -887,1533 +903,43 @@
     "pins": [
      {
       "number": "1",
-      "name": "3V3",
-      "position": {
-       "x": -90,
-       "y": -180
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "power_out"
-     },
-     {
-      "number": "2",
-      "name": "EN",
-      "position": {
-       "x": -90,
-       "y": -160
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "3",
-      "name": "IO36/VP",
-      "position": {
-       "x": -90,
-       "y": -140
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "4",
-      "name": "IO39/VN",
-      "position": {
-       "x": -90,
-       "y": -120
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "5",
-      "name": "IO34",
-      "position": {
-       "x": -90,
-       "y": -100
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "6",
-      "name": "IO35",
-      "position": {
-       "x": -90,
-       "y": -80
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "7",
-      "name": "IO32",
-      "position": {
-       "x": -90,
-       "y": -60
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "8",
-      "name": "IO33",
-      "position": {
-       "x": -90,
-       "y": -40
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "9",
-      "name": "IO25",
-      "position": {
-       "x": -90,
-       "y": -20
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "10",
-      "name": "IO26",
-      "position": {
-       "x": -90,
-       "y": 0
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "11",
-      "name": "IO27",
-      "position": {
-       "x": -90,
-       "y": 20
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "12",
-      "name": "IO14",
-      "position": {
-       "x": -90,
-       "y": 40
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "13",
-      "name": "IO12",
-      "position": {
-       "x": -90,
-       "y": 60
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "14",
-      "name": "GND",
-      "position": {
-       "x": -90,
-       "y": 80
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "15",
-      "name": "IO13",
-      "position": {
-       "x": -90,
-       "y": 100
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "16",
-      "name": "SD2",
-      "position": {
-       "x": -90,
-       "y": 120
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "passive"
-     },
-     {
-      "number": "17",
-      "name": "SD3",
-      "position": {
-       "x": -90,
-       "y": 140
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "passive"
-     },
-     {
-      "number": "18",
-      "name": "CMD",
-      "position": {
-       "x": -90,
-       "y": 160
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "passive"
-     },
-     {
-      "number": "19",
       "name": "5V",
       "position": {
        "x": -90,
-       "y": 180
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "20",
-      "name": "GND",
-      "position": {
-       "x": 90,
-       "y": -180
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "21",
-      "name": "IO23",
-      "position": {
-       "x": 90,
-       "y": -160
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "22",
-      "name": "IO22",
-      "position": {
-       "x": 90,
-       "y": -140
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "23",
-      "name": "TX/IO1",
-      "position": {
-       "x": 90,
-       "y": -120
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "24",
-      "name": "RX/IO3",
-      "position": {
-       "x": 90,
-       "y": -100
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "25",
-      "name": "IO21",
-      "position": {
-       "x": 90,
-       "y": -80
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "26",
-      "name": "GND",
-      "position": {
-       "x": 90,
-       "y": -60
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "27",
-      "name": "IO19",
-      "position": {
-       "x": 90,
-       "y": -40
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "28",
-      "name": "IO18",
-      "position": {
-       "x": 90,
-       "y": -20
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "29",
-      "name": "IO5",
-      "position": {
-       "x": 90,
-       "y": 0
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "30",
-      "name": "IO17",
-      "position": {
-       "x": 90,
-       "y": 20
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "31",
-      "name": "IO16",
-      "position": {
-       "x": 90,
-       "y": 40
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "32",
-      "name": "IO4",
-      "position": {
-       "x": 90,
-       "y": 60
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "33",
-      "name": "IO0",
-      "position": {
-       "x": 90,
-       "y": 80
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "34",
-      "name": "IO2",
-      "position": {
-       "x": 90,
-       "y": 100
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "35",
-      "name": "IO15",
-      "position": {
-       "x": 90,
-       "y": 120
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "36",
-      "name": "SD1",
-      "position": {
-       "x": 90,
-       "y": 140
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "passive"
-     },
-     {
-      "number": "37",
-      "name": "SD0",
-      "position": {
-       "x": 90,
-       "y": 160
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "passive"
-     },
-     {
-      "number": "38",
-      "name": "CLK",
-      "position": {
-       "x": 90,
-       "y": 180
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "passive"
-     }
-    ]
-   },
-   "footprint": {
-    "type": "through_hole",
-    "pads": [
-     {
-      "number": "1",
-      "gridPosition": {
-       "col": 0,
-       "row": 0
-      },
-      "shape": "square"
-     },
-     {
-      "number": "2",
-      "gridPosition": {
-       "col": 0,
-       "row": 1
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "3",
-      "gridPosition": {
-       "col": 0,
-       "row": 2
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "4",
-      "gridPosition": {
-       "col": 0,
-       "row": 3
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "5",
-      "gridPosition": {
-       "col": 0,
-       "row": 4
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "6",
-      "gridPosition": {
-       "col": 0,
-       "row": 5
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "7",
-      "gridPosition": {
-       "col": 0,
-       "row": 6
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "8",
-      "gridPosition": {
-       "col": 0,
-       "row": 7
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "9",
-      "gridPosition": {
-       "col": 0,
-       "row": 8
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "10",
-      "gridPosition": {
-       "col": 0,
-       "row": 9
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "11",
-      "gridPosition": {
-       "col": 0,
-       "row": 10
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "12",
-      "gridPosition": {
-       "col": 0,
-       "row": 11
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "13",
-      "gridPosition": {
-       "col": 0,
-       "row": 12
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "14",
-      "gridPosition": {
-       "col": 0,
-       "row": 13
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "15",
-      "gridPosition": {
-       "col": 0,
-       "row": 14
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "16",
-      "gridPosition": {
-       "col": 0,
-       "row": 15
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "17",
-      "gridPosition": {
-       "col": 0,
-       "row": 16
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "18",
-      "gridPosition": {
-       "col": 0,
-       "row": 17
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "19",
-      "gridPosition": {
-       "col": 0,
-       "row": 18
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "20",
-      "gridPosition": {
-       "col": 9,
-       "row": 0
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "21",
-      "gridPosition": {
-       "col": 9,
-       "row": 1
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "22",
-      "gridPosition": {
-       "col": 9,
-       "row": 2
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "23",
-      "gridPosition": {
-       "col": 9,
-       "row": 3
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "24",
-      "gridPosition": {
-       "col": 9,
-       "row": 4
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "25",
-      "gridPosition": {
-       "col": 9,
-       "row": 5
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "26",
-      "gridPosition": {
-       "col": 9,
-       "row": 6
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "27",
-      "gridPosition": {
-       "col": 9,
-       "row": 7
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "28",
-      "gridPosition": {
-       "col": 9,
-       "row": 8
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "29",
-      "gridPosition": {
-       "col": 9,
-       "row": 9
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "30",
-      "gridPosition": {
-       "col": 9,
-       "row": 10
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "31",
-      "gridPosition": {
-       "col": 9,
-       "row": 11
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "32",
-      "gridPosition": {
-       "col": 9,
-       "row": 12
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "33",
-      "gridPosition": {
-       "col": 9,
-       "row": 13
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "34",
-      "gridPosition": {
-       "col": 9,
-       "row": 14
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "35",
-      "gridPosition": {
-       "col": 9,
-       "row": 15
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "36",
-      "gridPosition": {
-       "col": 9,
-       "row": 16
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "37",
-      "gridPosition": {
-       "col": 9,
-       "row": 17
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "38",
-      "gridPosition": {
-       "col": 9,
-       "row": 18
-      },
-      "shape": "circle"
-     }
-    ],
-    "silkscreen": [
-     {
-      "type": "rectangle",
-      "start": {
-       "col": 0,
-       "row": 0
-      },
-      "end": {
-       "col": 9,
-       "row": 18
-      }
-     }
-    ],
-    "spanHoles": {
-     "col": 10,
-     "row": 19
-    }
-   },
-   "model3d": {
-    "type": "parametric",
-    "shape": "ic_dip",
-    "params": {
-     "pinCount": 38,
-     "bodyWidth": 22.86,
-     "bodyLength": 48.26,
-     "pinSpacing": 2.54,
-     "rowSpacing": 22.86
-    }
-   },
-   "pinMapping": {
-    "1": "1",
-    "2": "2",
-    "3": "3",
-    "4": "4",
-    "5": "5",
-    "6": "6",
-    "7": "7",
-    "8": "8",
-    "9": "9",
-    "10": "10",
-    "11": "11",
-    "12": "12",
-    "13": "13",
-    "14": "14",
-    "15": "15",
-    "16": "16",
-    "17": "17",
-    "18": "18",
-    "19": "19",
-    "20": "20",
-    "21": "21",
-    "22": "22",
-    "23": "23",
-    "24": "24",
-    "25": "25",
-    "26": "26",
-    "27": "27",
-    "28": "28",
-    "29": "29",
-    "30": "30",
-    "31": "31",
-    "32": "32",
-    "33": "33",
-    "34": "34",
-    "35": "35",
-    "36": "36",
-    "37": "37",
-    "38": "38"
-   },
-   "defaultProperties": {
-    "value": "ESP32-38pin"
-   },
-   "isBuiltIn": false
-  },
-  {
-   "id": "orca_esp32_doit_30",
-   "name": "ESP32 DOIT DevKit V1 30-Pin",
-   "prefix": "U",
-   "category": "OrcaOne",
-   "description": "DOIT V1 2x15, Abstand 25,4 mm angenommen - nachmessen",
-   "symbol": {
-    "graphics": [
-     {
-      "type": "rectangle",
-      "start": {
-       "x": -70,
-       "y": -170
-      },
-      "end": {
-       "x": 70,
-       "y": 170
-      },
-      "stroke": "#2176B7",
-      "strokeWidth": 2
-     }
-    ],
-    "pins": [
-     {
-      "number": "1",
-      "name": "EN",
-      "position": {
-       "x": -100,
-       "y": -140
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "2",
-      "name": "VP/IO36",
-      "position": {
-       "x": -100,
-       "y": -120
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "3",
-      "name": "VN/IO39",
-      "position": {
-       "x": -100,
-       "y": -100
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "4",
-      "name": "IO34",
-      "position": {
-       "x": -100,
        "y": -80
       },
       "length": 30,
       "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "5",
-      "name": "IO35",
-      "position": {
-       "x": -100,
-       "y": -60
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "6",
-      "name": "IO32",
-      "position": {
-       "x": -100,
-       "y": -40
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "7",
-      "name": "IO33",
-      "position": {
-       "x": -100,
-       "y": -20
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "8",
-      "name": "IO25",
-      "position": {
-       "x": -100,
-       "y": 0
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "9",
-      "name": "IO26",
-      "position": {
-       "x": -100,
-       "y": 20
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "10",
-      "name": "IO27",
-      "position": {
-       "x": -100,
-       "y": 40
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "11",
-      "name": "IO14",
-      "position": {
-       "x": -100,
-       "y": 60
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "12",
-      "name": "IO12",
-      "position": {
-       "x": -100,
-       "y": 80
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "13",
-      "name": "IO13",
-      "position": {
-       "x": -100,
-       "y": 100
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "14",
-      "name": "GND",
-      "position": {
-       "x": -100,
-       "y": 120
-      },
-      "length": 30,
-      "direction": 0,
       "electricalType": "power_in"
-     },
-     {
-      "number": "15",
-      "name": "VIN",
-      "position": {
-       "x": -100,
-       "y": 140
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "16",
-      "name": "IO23",
-      "position": {
-       "x": 100,
-       "y": -140
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "17",
-      "name": "IO22",
-      "position": {
-       "x": 100,
-       "y": -120
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "18",
-      "name": "TX0/IO1",
-      "position": {
-       "x": 100,
-       "y": -100
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "19",
-      "name": "RX0/IO3",
-      "position": {
-       "x": 100,
-       "y": -80
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "20",
-      "name": "IO21",
-      "position": {
-       "x": 100,
-       "y": -60
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "21",
-      "name": "IO19",
-      "position": {
-       "x": 100,
-       "y": -40
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "22",
-      "name": "IO18",
-      "position": {
-       "x": 100,
-       "y": -20
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "23",
-      "name": "IO5",
-      "position": {
-       "x": 100,
-       "y": 0
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "24",
-      "name": "IO17",
-      "position": {
-       "x": 100,
-       "y": 20
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "25",
-      "name": "IO16",
-      "position": {
-       "x": 100,
-       "y": 40
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "26",
-      "name": "IO4",
-      "position": {
-       "x": 100,
-       "y": 60
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "27",
-      "name": "IO2",
-      "position": {
-       "x": 100,
-       "y": 80
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "28",
-      "name": "IO15",
-      "position": {
-       "x": 100,
-       "y": 100
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "29",
-      "name": "GND",
-      "position": {
-       "x": 100,
-       "y": 120
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "30",
-      "name": "3V3",
-      "position": {
-       "x": 100,
-       "y": 140
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "power_out"
-     }
-    ]
-   },
-   "footprint": {
-    "type": "through_hole",
-    "pads": [
-     {
-      "number": "1",
-      "gridPosition": {
-       "col": 0,
-       "row": 0
-      },
-      "shape": "square"
      },
      {
       "number": "2",
-      "gridPosition": {
-       "col": 0,
-       "row": 1
+      "name": "GND",
+      "position": {
+       "x": -90,
+       "y": -60
       },
-      "shape": "circle"
+      "length": 30,
+      "direction": 0,
+      "electricalType": "power_in"
      },
      {
       "number": "3",
-      "gridPosition": {
-       "col": 0,
-       "row": 2
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "4",
-      "gridPosition": {
-       "col": 0,
-       "row": 3
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "5",
-      "gridPosition": {
-       "col": 0,
-       "row": 4
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "6",
-      "gridPosition": {
-       "col": 0,
-       "row": 5
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "7",
-      "gridPosition": {
-       "col": 0,
-       "row": 6
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "8",
-      "gridPosition": {
-       "col": 0,
-       "row": 7
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "9",
-      "gridPosition": {
-       "col": 0,
-       "row": 8
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "10",
-      "gridPosition": {
-       "col": 0,
-       "row": 9
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "11",
-      "gridPosition": {
-       "col": 0,
-       "row": 10
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "12",
-      "gridPosition": {
-       "col": 0,
-       "row": 11
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "13",
-      "gridPosition": {
-       "col": 0,
-       "row": 12
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "14",
-      "gridPosition": {
-       "col": 0,
-       "row": 13
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "15",
-      "gridPosition": {
-       "col": 0,
-       "row": 14
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "16",
-      "gridPosition": {
-       "col": 10,
-       "row": 0
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "17",
-      "gridPosition": {
-       "col": 10,
-       "row": 1
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "18",
-      "gridPosition": {
-       "col": 10,
-       "row": 2
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "19",
-      "gridPosition": {
-       "col": 10,
-       "row": 3
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "20",
-      "gridPosition": {
-       "col": 10,
-       "row": 4
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "21",
-      "gridPosition": {
-       "col": 10,
-       "row": 5
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "22",
-      "gridPosition": {
-       "col": 10,
-       "row": 6
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "23",
-      "gridPosition": {
-       "col": 10,
-       "row": 7
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "24",
-      "gridPosition": {
-       "col": 10,
-       "row": 8
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "25",
-      "gridPosition": {
-       "col": 10,
-       "row": 9
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "26",
-      "gridPosition": {
-       "col": 10,
-       "row": 10
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "27",
-      "gridPosition": {
-       "col": 10,
-       "row": 11
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "28",
-      "gridPosition": {
-       "col": 10,
-       "row": 12
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "29",
-      "gridPosition": {
-       "col": 10,
-       "row": 13
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "30",
-      "gridPosition": {
-       "col": 10,
-       "row": 14
-      },
-      "shape": "circle"
-     }
-    ],
-    "silkscreen": [
-     {
-      "type": "rectangle",
-      "start": {
-       "col": 0,
-       "row": 0
-      },
-      "end": {
-       "col": 10,
-       "row": 14
-      }
-     }
-    ],
-    "spanHoles": {
-     "col": 11,
-     "row": 15
-    }
-   },
-   "model3d": {
-    "type": "parametric",
-    "shape": "ic_dip",
-    "params": {
-     "pinCount": 30,
-     "bodyWidth": 25.4,
-     "bodyLength": 38.1,
-     "pinSpacing": 2.54,
-     "rowSpacing": 25.4
-    }
-   },
-   "pinMapping": {
-    "1": "1",
-    "2": "2",
-    "3": "3",
-    "4": "4",
-    "5": "5",
-    "6": "6",
-    "7": "7",
-    "8": "8",
-    "9": "9",
-    "10": "10",
-    "11": "11",
-    "12": "12",
-    "13": "13",
-    "14": "14",
-    "15": "15",
-    "16": "16",
-    "17": "17",
-    "18": "18",
-    "19": "19",
-    "20": "20",
-    "21": "21",
-    "22": "22",
-    "23": "23",
-    "24": "24",
-    "25": "25",
-    "26": "26",
-    "27": "27",
-    "28": "28",
-    "29": "29",
-    "30": "30"
-   },
-   "defaultProperties": {
-    "value": "ESP32-DOIT-30"
-   },
-   "isBuiltIn": false
-  },
-  {
-   "id": "orca_esp32c5_devkitc1",
-   "name": "ESP32-C5-DevKitC-1 v1.2 (5 GHz)",
-   "prefix": "U",
-   "category": "OrcaOne",
-   "description": "ESP32-C5-DevKitC-1 v1.2, 2x16, 25,4 mm",
-   "symbol": {
-    "graphics": [
-     {
-      "type": "rectangle",
-      "start": {
-       "x": -60,
-       "y": -180
-      },
-      "end": {
-       "x": 60,
-       "y": 180
-      },
-      "stroke": "#2176B7",
-      "strokeWidth": 2
-     }
-    ],
-    "pins": [
-     {
-      "number": "1",
       "name": "3V3",
       "position": {
        "x": -90,
-       "y": -150
+       "y": -40
       },
       "length": 30,
       "direction": 0,
       "electricalType": "power_out"
      },
      {
-      "number": "2",
-      "name": "RST",
-      "position": {
-       "x": -90,
-       "y": -130
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "input"
-     },
-     {
-      "number": "3",
-      "name": "IO2",
-      "position": {
-       "x": -90,
-       "y": -110
-      },
-      "length": 30,
-      "direction": 0,
-      "electricalType": "bidirectional"
-     },
-     {
       "number": "4",
-      "name": "IO3",
+      "name": "GP0",
       "position": {
        "x": -90,
-       "y": -90
+       "y": -20
       },
       "length": 30,
       "direction": 0,
@@ -2421,10 +947,10 @@
      },
      {
       "number": "5",
-      "name": "IO0",
+      "name": "GP1",
       "position": {
        "x": -90,
-       "y": -70
+       "y": 0
       },
       "length": 30,
       "direction": 0,
@@ -2432,10 +958,10 @@
      },
      {
       "number": "6",
-      "name": "IO1",
+      "name": "GP2",
       "position": {
        "x": -90,
-       "y": -50
+       "y": 20
       },
       "length": 30,
       "direction": 0,
@@ -2443,10 +969,10 @@
      },
      {
       "number": "7",
-      "name": "IO6",
+      "name": "GP3",
       "position": {
        "x": -90,
-       "y": -30
+       "y": 40
       },
       "length": 30,
       "direction": 0,
@@ -2454,10 +980,10 @@
      },
      {
       "number": "8",
-      "name": "IO7",
+      "name": "GP4",
       "position": {
        "x": -90,
-       "y": -10
+       "y": 60
       },
       "length": 30,
       "direction": 0,
@@ -2465,10 +991,10 @@
      },
      {
       "number": "9",
-      "name": "IO8",
+      "name": "GP5",
       "position": {
        "x": -90,
-       "y": 10
+       "y": 80
       },
       "length": 30,
       "direction": 0,
@@ -2476,256 +1002,102 @@
      },
      {
       "number": "10",
-      "name": "IO9",
+      "name": "GP11/TX",
       "position": {
-       "x": -90,
-       "y": 30
+       "x": 90,
+       "y": -80
       },
       "length": 30,
-      "direction": 0,
+      "direction": 180,
       "electricalType": "bidirectional"
      },
      {
       "number": "11",
-      "name": "IO10",
+      "name": "GP12/RX",
       "position": {
-       "x": -90,
-       "y": 50
+       "x": 90,
+       "y": -60
       },
       "length": 30,
-      "direction": 0,
+      "direction": 180,
       "electricalType": "bidirectional"
      },
      {
       "number": "12",
-      "name": "IO26",
+      "name": "GP13/D-",
       "position": {
-       "x": -90,
-       "y": 70
+       "x": 90,
+       "y": -40
       },
       "length": 30,
-      "direction": 0,
+      "direction": 180,
       "electricalType": "bidirectional"
      },
      {
       "number": "13",
-      "name": "IO25",
+      "name": "GP14/D+",
       "position": {
-       "x": -90,
-       "y": 90
+       "x": 90,
+       "y": -20
       },
       "length": 30,
-      "direction": 0,
+      "direction": 180,
       "electricalType": "bidirectional"
      },
      {
       "number": "14",
-      "name": "5V",
+      "name": "GP10",
       "position": {
-       "x": -90,
-       "y": 110
+       "x": 90,
+       "y": 0
       },
       "length": 30,
-      "direction": 0,
-      "electricalType": "power_in"
+      "direction": 180,
+      "electricalType": "bidirectional"
      },
      {
       "number": "15",
-      "name": "GND",
+      "name": "GP9",
       "position": {
-       "x": -90,
-       "y": 130
+       "x": 90,
+       "y": 20
       },
       "length": 30,
-      "direction": 0,
-      "electricalType": "power_in"
+      "direction": 180,
+      "electricalType": "bidirectional"
      },
      {
       "number": "16",
-      "name": "NC",
+      "name": "GP8",
       "position": {
-       "x": -90,
-       "y": 150
+       "x": 90,
+       "y": 40
       },
       "length": 30,
-      "direction": 0,
-      "electricalType": "passive"
+      "direction": 180,
+      "electricalType": "bidirectional"
      },
      {
       "number": "17",
-      "name": "GND",
+      "name": "GP7",
       "position": {
        "x": 90,
-       "y": -150
+       "y": 60
       },
       "length": 30,
       "direction": 180,
-      "electricalType": "power_in"
+      "electricalType": "bidirectional"
      },
      {
       "number": "18",
-      "name": "TX",
+      "name": "GP6",
       "position": {
        "x": 90,
-       "y": -130
+       "y": 80
       },
       "length": 30,
       "direction": 180,
       "electricalType": "bidirectional"
-     },
-     {
-      "number": "19",
-      "name": "RX",
-      "position": {
-       "x": 90,
-       "y": -110
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "20",
-      "name": "IO24",
-      "position": {
-       "x": 90,
-       "y": -90
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "21",
-      "name": "IO23",
-      "position": {
-       "x": 90,
-       "y": -70
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "22",
-      "name": "NC/IO15",
-      "position": {
-       "x": 90,
-       "y": -50
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "23",
-      "name": "IO27",
-      "position": {
-       "x": 90,
-       "y": -30
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "24",
-      "name": "IO4",
-      "position": {
-       "x": 90,
-       "y": -10
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "25",
-      "name": "IO5",
-      "position": {
-       "x": 90,
-       "y": 10
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "26",
-      "name": "NC",
-      "position": {
-       "x": 90,
-       "y": 30
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "passive"
-     },
-     {
-      "number": "27",
-      "name": "IO28",
-      "position": {
-       "x": 90,
-       "y": 50
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "28",
-      "name": "GND",
-      "position": {
-       "x": 90,
-       "y": 70
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "29",
-      "name": "IO14",
-      "position": {
-       "x": 90,
-       "y": 90
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "30",
-      "name": "IO13",
-      "position": {
-       "x": 90,
-       "y": 110
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "bidirectional"
-     },
-     {
-      "number": "31",
-      "name": "GND",
-      "position": {
-       "x": 90,
-       "y": 130
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "power_in"
-     },
-     {
-      "number": "32",
-      "name": "NC",
-      "position": {
-       "x": 90,
-       "y": 150
-      },
-      "length": 30,
-      "direction": 180,
-      "electricalType": "passive"
      }
     ]
    },
@@ -2807,184 +1179,80 @@
      {
       "number": "10",
       "gridPosition": {
-       "col": 0,
-       "row": 9
+       "col": 6,
+       "row": 0
       },
       "shape": "circle"
      },
      {
       "number": "11",
       "gridPosition": {
-       "col": 0,
-       "row": 10
+       "col": 6,
+       "row": 1
       },
       "shape": "circle"
      },
      {
       "number": "12",
       "gridPosition": {
-       "col": 0,
-       "row": 11
+       "col": 6,
+       "row": 2
       },
       "shape": "circle"
      },
      {
       "number": "13",
       "gridPosition": {
-       "col": 0,
-       "row": 12
+       "col": 6,
+       "row": 3
       },
       "shape": "circle"
      },
      {
       "number": "14",
       "gridPosition": {
-       "col": 0,
-       "row": 13
+       "col": 6,
+       "row": 4
       },
       "shape": "circle"
      },
      {
       "number": "15",
       "gridPosition": {
-       "col": 0,
-       "row": 14
+       "col": 6,
+       "row": 5
       },
       "shape": "circle"
      },
      {
       "number": "16",
       "gridPosition": {
-       "col": 0,
-       "row": 15
+       "col": 6,
+       "row": 6
       },
       "shape": "circle"
      },
      {
       "number": "17",
       "gridPosition": {
-       "col": 10,
-       "row": 0
+       "col": 6,
+       "row": 7
       },
       "shape": "circle"
      },
      {
       "number": "18",
       "gridPosition": {
-       "col": 10,
-       "row": 1
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "19",
-      "gridPosition": {
-       "col": 10,
-       "row": 2
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "20",
-      "gridPosition": {
-       "col": 10,
-       "row": 3
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "21",
-      "gridPosition": {
-       "col": 10,
-       "row": 4
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "22",
-      "gridPosition": {
-       "col": 10,
-       "row": 5
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "23",
-      "gridPosition": {
-       "col": 10,
-       "row": 6
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "24",
-      "gridPosition": {
-       "col": 10,
-       "row": 7
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "25",
-      "gridPosition": {
-       "col": 10,
+       "col": 6,
        "row": 8
       },
       "shape": "circle"
      },
      {
-      "number": "26",
+      "number": "X1",
       "gridPosition": {
-       "col": 10,
-       "row": 9
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "27",
-      "gridPosition": {
-       "col": 10,
+       "col": 3,
        "row": 10
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "28",
-      "gridPosition": {
-       "col": 10,
-       "row": 11
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "29",
-      "gridPosition": {
-       "col": 10,
-       "row": 12
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "30",
-      "gridPosition": {
-       "col": 10,
-       "row": 13
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "31",
-      "gridPosition": {
-       "col": 10,
-       "row": 14
-      },
-      "shape": "circle"
-     },
-     {
-      "number": "32",
-      "gridPosition": {
-       "col": 10,
-       "row": 15
       },
       "shape": "circle"
      }
@@ -2997,25 +1265,25 @@
        "row": 0
       },
       "end": {
-       "col": 10,
-       "row": 15
+       "col": 6,
+       "row": 10
       }
      }
     ],
     "spanHoles": {
-     "col": 11,
-     "row": 16
+     "col": 7,
+     "row": 11
     }
    },
    "model3d": {
     "type": "parametric",
     "shape": "ic_dip",
     "params": {
-     "pinCount": 32,
-     "bodyWidth": 25.4,
-     "bodyLength": 40.64,
+     "pinCount": 18,
+     "bodyWidth": 15.24,
+     "bodyLength": 22.86,
      "pinSpacing": 2.54,
-     "rowSpacing": 25.4
+     "rowSpacing": 15.24
     }
    },
    "pinMapping": {
@@ -3036,24 +1304,10 @@
     "15": "15",
     "16": "16",
     "17": "17",
-    "18": "18",
-    "19": "19",
-    "20": "20",
-    "21": "21",
-    "22": "22",
-    "23": "23",
-    "24": "24",
-    "25": "25",
-    "26": "26",
-    "27": "27",
-    "28": "28",
-    "29": "29",
-    "30": "30",
-    "31": "31",
-    "32": "32"
+    "18": "18"
    },
    "defaultProperties": {
-    "value": "ESP32-C5"
+    "value": "ESP32-C5-Zero"
    },
    "isBuiltIn": false
   },
@@ -3062,7 +1316,7 @@
    "name": "OLED 1.3\" SH1106 I2C (GND-VCC-SCL-SDA)",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "I2C, Pins GND VCC SCL SDA",
+   "description": "Modul 33,5 x 35,4 mm, H ca. 3 mm; Leiste mittig an einer Kante; X-Pads = nur Umrissmarken, nicht anschliessen | I2C, Pins GND VCC SCL SDA",
    "symbol": {
     "graphics": [
      {
@@ -3133,7 +1387,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 5
       },
       "shape": "square"
      },
@@ -3141,7 +1395,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 6
       },
       "shape": "circle"
      },
@@ -3149,7 +1403,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 7
       },
       "shape": "circle"
      },
@@ -3157,7 +1411,23 @@
       "number": "4",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 8
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 12,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 12,
+       "row": 13
       },
       "shape": "circle"
      }
@@ -3170,14 +1440,14 @@
        "row": 0
       },
       "end": {
-       "col": 0,
-       "row": 3
+       "col": 12,
+       "row": 13
       }
      }
     ],
     "spanHoles": {
-     "col": 1,
-     "row": 4
+     "col": 13,
+     "row": 14
     }
    },
    "model3d": {
@@ -3204,7 +1474,7 @@
    "name": "OLED 1.3\" SH1106 I2C (VCC-GND-SCL-SDA)",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "I2C, Pins VCC GND SCL SDA",
+   "description": "Modul 33,5 x 35,4 mm, H ca. 3 mm; Leiste mittig an einer Kante; X-Pads = nur Umrissmarken, nicht anschliessen | I2C, Pins VCC GND SCL SDA",
    "symbol": {
     "graphics": [
      {
@@ -3275,7 +1545,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 5
       },
       "shape": "square"
      },
@@ -3283,7 +1553,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 6
       },
       "shape": "circle"
      },
@@ -3291,7 +1561,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 7
       },
       "shape": "circle"
      },
@@ -3299,7 +1569,23 @@
       "number": "4",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 8
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 12,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 12,
+       "row": 13
       },
       "shape": "circle"
      }
@@ -3312,14 +1598,14 @@
        "row": 0
       },
       "end": {
-       "col": 0,
-       "row": 3
+       "col": 12,
+       "row": 13
       }
      }
     ],
     "spanHoles": {
-     "col": 1,
-     "row": 4
+     "col": 13,
+     "row": 14
     }
    },
    "model3d": {
@@ -3346,7 +1632,7 @@
    "name": "PN532 NFC (I2C/HSU-Leiste, 4-Pin)",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "4-Pin-Leiste GND VCC SDA SCL",
+   "description": "Modul 42,7 x 40,4 mm, H ca. 4 mm; Leistenposition geschaetzt; X-Pads = nur Umrissmarken, nicht anschliessen | 4-Pin-Leiste GND VCC SDA SCL",
    "symbol": {
     "graphics": [
      {
@@ -3417,7 +1703,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 6
       },
       "shape": "square"
      },
@@ -3425,7 +1711,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 7
       },
       "shape": "circle"
      },
@@ -3433,7 +1719,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 8
       },
       "shape": "circle"
      },
@@ -3441,7 +1727,23 @@
       "number": "4",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 9
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 16,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 16,
+       "row": 15
       },
       "shape": "circle"
      }
@@ -3454,14 +1756,14 @@
        "row": 0
       },
       "end": {
-       "col": 0,
-       "row": 3
+       "col": 16,
+       "row": 15
       }
      }
     ],
     "spanHoles": {
-     "col": 1,
-     "row": 4
+     "col": 17,
+     "row": 16
     }
    },
    "model3d": {
@@ -3710,7 +2012,7 @@
    "name": "KY-040 Drehencoder",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "CLK DT SW + GND",
+   "description": "Modul 32 x 19 mm, H ca. 30 mm; Hoehe inkl. Achse, Gewinde M7; X-Pads = nur Umrissmarken, nicht anschliessen | CLK DT SW + GND",
    "symbol": {
     "graphics": [
      {
@@ -3792,7 +2094,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 1
       },
       "shape": "square"
      },
@@ -3800,7 +2102,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 2
       },
       "shape": "circle"
      },
@@ -3808,7 +2110,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 3
       },
       "shape": "circle"
      },
@@ -3816,7 +2118,7 @@
       "number": "4",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 4
       },
       "shape": "circle"
      },
@@ -3824,7 +2126,23 @@
       "number": "5",
       "gridPosition": {
        "col": 0,
-       "row": 4
+       "row": 5
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 12,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 12,
+       "row": 6
       },
       "shape": "circle"
      }
@@ -3837,14 +2155,14 @@
        "row": 0
       },
       "end": {
-       "col": 0,
-       "row": 4
+       "col": 12,
+       "row": 6
       }
      }
     ],
     "spanHoles": {
-     "col": 1,
-     "row": 5
+     "col": 13,
+     "row": 7
     }
    },
    "model3d": {
@@ -3872,7 +2190,7 @@
    "name": "KY-022 IR-Empfaenger",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "S + -",
+   "description": "Modul 19 x 15 mm, H ca. 10 mm; X-Pads = nur Umrissmarken, nicht anschliessen | S + -",
    "symbol": {
     "graphics": [
      {
@@ -3932,7 +2250,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 1
       },
       "shape": "square"
      },
@@ -3940,7 +2258,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 2
       },
       "shape": "circle"
      },
@@ -3948,7 +2266,23 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 3
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 6,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 6,
+       "row": 4
       },
       "shape": "circle"
      }
@@ -3961,14 +2295,14 @@
        "row": 0
       },
       "end": {
-       "col": 0,
-       "row": 2
+       "col": 6,
+       "row": 4
       }
      }
     ],
     "spanHoles": {
-     "col": 1,
-     "row": 3
+     "col": 7,
+     "row": 5
     }
    },
    "model3d": {
@@ -3994,7 +2328,7 @@
    "name": "KY-005 IR-Sender",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "S (+) -",
+   "description": "Modul 19 x 15 mm, H ca. 10 mm; Masse wie KY-022 angenommen; X-Pads = nur Umrissmarken, nicht anschliessen | S (+) -",
    "symbol": {
     "graphics": [
      {
@@ -4054,7 +2388,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 1
       },
       "shape": "square"
      },
@@ -4062,7 +2396,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 2
       },
       "shape": "circle"
      },
@@ -4070,7 +2404,23 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 3
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 6,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 6,
+       "row": 4
       },
       "shape": "circle"
      }
@@ -4083,14 +2433,14 @@
        "row": 0
       },
       "end": {
-       "col": 0,
-       "row": 2
+       "col": 6,
+       "row": 4
       }
      }
     ],
     "spanHoles": {
-     "col": 1,
-     "row": 3
+     "col": 7,
+     "row": 5
     }
    },
    "model3d": {
@@ -4116,7 +2466,7 @@
    "name": "NRF24L01+ (2x4)",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "2x4: GND VCC CE CSN SCK MOSI MISO IRQ",
+   "description": "Modul 40,7 x 15,5 mm, H ca. 12,2 mm; PA+LNA; SMA + Antenne ragen ueber die 40,7 mm hinaus; X-Pads = nur Umrissmarken, nicht anschliessen | 2x4: GND VCC CE CSN SCK MOSI MISO IRQ",
    "symbol": {
     "graphics": [
      {
@@ -4231,7 +2581,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 1
       },
       "shape": "square"
      },
@@ -4239,7 +2589,7 @@
       "number": "2",
       "gridPosition": {
        "col": 1,
-       "row": 0
+       "row": 1
       },
       "shape": "circle"
      },
@@ -4247,7 +2597,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 2
       },
       "shape": "circle"
      },
@@ -4255,7 +2605,7 @@
       "number": "4",
       "gridPosition": {
        "col": 1,
-       "row": 1
+       "row": 2
       },
       "shape": "circle"
      },
@@ -4263,7 +2613,7 @@
       "number": "5",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 3
       },
       "shape": "circle"
      },
@@ -4271,7 +2621,7 @@
       "number": "6",
       "gridPosition": {
        "col": 1,
-       "row": 2
+       "row": 3
       },
       "shape": "circle"
      },
@@ -4279,7 +2629,7 @@
       "number": "7",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 4
       },
       "shape": "circle"
      },
@@ -4287,7 +2637,23 @@
       "number": "8",
       "gridPosition": {
        "col": 1,
-       "row": 3
+       "row": 4
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 15,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 15,
+       "row": 5
       },
       "shape": "circle"
      }
@@ -4300,14 +2666,14 @@
        "row": 0
       },
       "end": {
-       "col": 1,
-       "row": 3
+       "col": 15,
+       "row": 5
       }
      }
     ],
     "spanHoles": {
-     "col": 2,
-     "row": 4
+     "col": 16,
+     "row": 6
     }
    },
    "model3d": {
@@ -4341,7 +2707,7 @@
    "name": "Micro-SD-Modul (SPI, 6-Pin)",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "GND VCC MISO MOSI SCK CS",
+   "description": "Modul 42 x 24 mm, H ca. 8 mm; Leiste abgewinkelt, Steckerplatz einplanen; X-Pads = nur Umrissmarken, nicht anschliessen | GND VCC MISO MOSI SCK CS",
    "symbol": {
     "graphics": [
      {
@@ -4434,7 +2800,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 2
       },
       "shape": "square"
      },
@@ -4442,7 +2808,7 @@
       "number": "2",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 3
       },
       "shape": "circle"
      },
@@ -4450,7 +2816,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 4
       },
       "shape": "circle"
      },
@@ -4458,7 +2824,7 @@
       "number": "4",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 5
       },
       "shape": "circle"
      },
@@ -4466,7 +2832,7 @@
       "number": "5",
       "gridPosition": {
        "col": 0,
-       "row": 4
+       "row": 6
       },
       "shape": "circle"
      },
@@ -4474,7 +2840,23 @@
       "number": "6",
       "gridPosition": {
        "col": 0,
-       "row": 5
+       "row": 7
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 16,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 16,
+       "row": 9
       },
       "shape": "circle"
      }
@@ -4487,14 +2869,14 @@
        "row": 0
       },
       "end": {
-       "col": 0,
-       "row": 5
+       "col": 16,
+       "row": 9
       }
      }
     ],
     "spanHoles": {
-     "col": 1,
-     "row": 6
+     "col": 17,
+     "row": 10
     }
    },
    "model3d": {
@@ -4523,7 +2905,7 @@
    "name": "CC1101 433 MHz (2x4)",
    "prefix": "M",
    "category": "OrcaOne",
-   "description": "2x4: GND VCC GDO0 CSN SCK MOSI MISO GDO2",
+   "description": "Modul 28 x 15 mm, H ca. 5 mm; mit SMA-Buchse ca. 39 mm lang; X-Pads = nur Umrissmarken, nicht anschliessen | 2x4: GND VCC GDO0 CSN SCK MOSI MISO GDO2",
    "symbol": {
     "graphics": [
      {
@@ -4638,7 +3020,7 @@
       "number": "1",
       "gridPosition": {
        "col": 0,
-       "row": 0
+       "row": 1
       },
       "shape": "square"
      },
@@ -4646,7 +3028,7 @@
       "number": "2",
       "gridPosition": {
        "col": 1,
-       "row": 0
+       "row": 1
       },
       "shape": "circle"
      },
@@ -4654,7 +3036,7 @@
       "number": "3",
       "gridPosition": {
        "col": 0,
-       "row": 1
+       "row": 2
       },
       "shape": "circle"
      },
@@ -4662,7 +3044,7 @@
       "number": "4",
       "gridPosition": {
        "col": 1,
-       "row": 1
+       "row": 2
       },
       "shape": "circle"
      },
@@ -4670,7 +3052,7 @@
       "number": "5",
       "gridPosition": {
        "col": 0,
-       "row": 2
+       "row": 3
       },
       "shape": "circle"
      },
@@ -4678,7 +3060,7 @@
       "number": "6",
       "gridPosition": {
        "col": 1,
-       "row": 2
+       "row": 3
       },
       "shape": "circle"
      },
@@ -4686,7 +3068,7 @@
       "number": "7",
       "gridPosition": {
        "col": 0,
-       "row": 3
+       "row": 4
       },
       "shape": "circle"
      },
@@ -4694,7 +3076,23 @@
       "number": "8",
       "gridPosition": {
        "col": 1,
-       "row": 3
+       "row": 4
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X1",
+      "gridPosition": {
+       "col": 10,
+       "row": 0
+      },
+      "shape": "circle"
+     },
+     {
+      "number": "X2",
+      "gridPosition": {
+       "col": 10,
+       "row": 5
       },
       "shape": "circle"
      }
@@ -4707,14 +3105,14 @@
        "row": 0
       },
       "end": {
-       "col": 1,
-       "row": 3
+       "col": 10,
+       "row": 5
       }
      }
     ],
     "spanHoles": {
-     "col": 2,
-     "row": 4
+     "col": 11,
+     "row": 6
     }
    },
    "model3d": {

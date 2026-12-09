@@ -62,7 +62,7 @@ def fp_2xN_odd_even(n_total):
     return pads, {"col": 2, "row": n_total // 2}
 
 
-SHORT = {'orca_esp32_devkitc_38': 'DevKitC V4 2x19, Reihenabstand 25,4 mm (10 Raster)', 'orca_esp32_38_narrow': '38-Pin-Klon 2x19, Reihenabstand 22,86 mm (9 Raster)', 'orca_esp32_doit_30': 'DOIT V1 2x15, Abstand 25,4 mm angenommen - nachmessen', 'orca_esp32c5_devkitc1': 'ESP32-C5-DevKitC-1 v1.2, 2x16, 25,4 mm', 'orca_oled_sh1106_gvcd': 'I2C, Pins GND VCC SCL SDA', 'orca_oled_sh1106_vgcd': 'I2C, Pins VCC GND SCL SDA', 'orca_pn532_i2c': '4-Pin-Leiste GND VCC SDA SCL', 'orca_pn532_spi': '8-Pin-Leiste SCK MISO MOSI SS VCC GND IRQ RSTO', 'orca_ky040': 'CLK DT SW + GND', 'orca_ky022': 'S + -', 'orca_ky005': 'S (+) -', 'orca_nrf24l01': '2x4: GND VCC CE CSN SCK MOSI MISO IRQ', 'orca_microsd_spi': 'GND VCC MISO MOSI SCK CS', 'orca_cc1101_2x4': '2x4: GND VCC GDO0 CSN SCK MOSI MISO GDO2'}
+SHORT = {'orca_esp32c5_zero': 'Waveshare 2x9, Reihenabstand 15,24 mm (6 Raster); GP23-28 nur Rueckseitenpads', 'orca_esp32_devkitc_38': 'DevKitC V4 2x19, Reihenabstand 25,4 mm (10 Raster)', 'orca_esp32_38_narrow': '38-Pin-Klon 2x19, Reihenabstand 22,86 mm (9 Raster)', 'orca_esp32_doit_30': 'DOIT V1 2x15, Abstand 25,4 mm angenommen - nachmessen', 'orca_esp32c5_devkitc1': 'ESP32-C5-DevKitC-1 v1.2, 2x16, 25,4 mm', 'orca_oled_sh1106_gvcd': 'I2C, Pins GND VCC SCL SDA', 'orca_oled_sh1106_vgcd': 'I2C, Pins VCC GND SCL SDA', 'orca_pn532_i2c': '4-Pin-Leiste GND VCC SDA SCL', 'orca_pn532_spi': '8-Pin-Leiste SCK MISO MOSI SS VCC GND IRQ RSTO', 'orca_ky040': 'CLK DT SW + GND', 'orca_ky022': 'S + -', 'orca_ky005': 'S (+) -', 'orca_nrf24l01': '2x4: GND VCC CE CSN SCK MOSI MISO IRQ', 'orca_microsd_spi': 'GND VCC MISO MOSI SCK CS', 'orca_cc1101_2x4': '2x4: GND VCC GDO0 CSN SCK MOSI MISO GDO2'}
 
 
 def make(cid, name, prefix, desc, value, symbol, pads, span, model3d, keywords):
@@ -114,6 +114,11 @@ J1_C5 = [("3V3", PO), ("RST", I), ("IO2", B), ("IO3", B), ("IO0", B), ("IO1", B)
 J3_C5 = [("GND", PI), ("TX", B), ("RX", B), ("IO24", B), ("IO23", B), ("NC/IO15", B), ("IO27", B), ("IO4", B),
          ("IO5", B), ("NC", P), ("IO28", B), ("GND", PI), ("IO14", B), ("IO13", B), ("GND", PI), ("NC", P)]
 
+# ---------- Waveshare ESP32-C5-Zero (2x9, Draufsicht, USB-C oben) ----------
+L_C5Z = [("5V", PI), ("GND", PI), ("3V3", PO), ("GP0", B), ("GP1", B), ("GP2", B), ("GP3", B), ("GP4", B), ("GP5", B)]
+R_C5Z = [("GP11/TX", B), ("GP12/RX", B), ("GP13/D-", B), ("GP14/D+", B), ("GP10", B), ("GP9", B), ("GP8", B),
+         ("GP7", B), ("GP6", B)]
+
 
 def numbered(lst, start=1):
     return [(start + i, n, t) for i, (n, t) in enumerate(lst)]
@@ -160,6 +165,10 @@ COMPONENTS = [
            "ESP32-C5-DevKitC-1 v1.2, J1/J3 je 16 Pins, Reihenabstand 25,4 mm laut Espressif-PCB-Zeichnung. "
            "v1.1 hat andere Belegung! NC/IO15 nur ohne PSRAM nutzbar.",
            J1_C5, J3_C5, 10, ["esp32-c5", "5ghz", "wifi6"]),
+    devkit("orca_esp32c5_zero", "ESP32-C5-Zero (Waveshare, 5 GHz)", "ESP32-C5-Zero",
+           "Waveshare ESP32-C5-Zero, 2x9, Reihenabstand 15,24 mm (6 Raster). GP23/24/25/28 nur als Pads auf der "
+           "Rueckseite, GP29 = WS2812-LED.",
+           L_C5Z, R_C5Z, 6, ["esp32-c5", "5ghz", "wifi6", "waveshare", "zero"]),
     single("orca_oled_sh1106_gvcd", "OLED 1.3\" SH1106 I2C (GND-VCC-SCL-SDA)", "SH1106 1.3\"",
            "1,3\" OLED 128x64, SH1106, I2C (Adr. meist 0x3C). Reihenfolge GND,VCC,SCL,SDA. "
            "Viele 1,3\"-Module haben VCC/GND vertauscht -> passende Variante waehlen! Modul ca. 35x34 mm." + CHECK,
@@ -206,6 +215,72 @@ COMPONENTS = [
 ]
 
 
+# ---------- Modulumrisse (Platzbedarf auf dem Lochraster) ----------
+# LochCAD zeichnet/reserviert spanHoles als Rechteck ab Ursprung (0,0).
+# Daher: Pads innerhalb des Modulumrisses verschieben, spanHoles = belegte Loecher unter dem Modul.
+# BODY[id] = (Breite x in mm [weg von der Leiste], Hoehe y in mm, Pin1-Abstand x, Pin1-Abstand y, Bauhoehe mm, Hinweis)
+P = 2.54
+def _centered(total_mm, n_pins):
+    return round((total_mm - (n_pins - 1) * P) / 2, 2)
+
+BODY = {
+    # DevKitC V4: Reihen 25,4 mm mittig auf 27,9 mm; Pin 1 ca. 6 mm von der Antennenkante (geschaetzt)
+    "orca_esp32_devkitc_38": (27.9, 54.4, 1.25, 6.0, 13, "Antenne oben ueber Pin 1, USB unten"),
+    "orca_esp32c5_zero":     (18.0, 28.0, 1.38, 1.59, None, "USB-C an der Pin-1-Kante, Antenne/IPEX an der Gegenseite"),
+    "orca_oled_sh1106_gvcd": (33.5, 35.4, 1.27, _centered(35.4, 4), 3, "Leiste mittig an einer Kante"),
+    "orca_oled_sh1106_vgcd": (33.5, 35.4, 1.27, _centered(35.4, 4), 3, "Leiste mittig an einer Kante"),
+    "orca_pn532_i2c":        (42.7, 40.4, 1.27, _centered(40.4, 4), 4, "Leistenposition geschaetzt"),
+    "orca_ky040":            (32.0, 19.0, 1.27, _centered(19.0, 5), 30, "Hoehe inkl. Achse, Gewinde M7"),
+    "orca_ky022":            (19.0, 15.0, 1.27, _centered(15.0, 3), 10, ""),
+    "orca_ky005":            (19.0, 15.0, 1.27, _centered(15.0, 3), 10, "Masse wie KY-022 angenommen"),
+    "orca_nrf24l01":         (40.7, 15.5, 1.27, _centered(15.5, 4), 12.2, "PA+LNA; SMA + Antenne ragen ueber die 40,7 mm hinaus"),
+    "orca_microsd_spi":      (42.0, 24.0, 1.27, _centered(24.0, 6), 8, "Leiste abgewinkelt, Steckerplatz einplanen"),
+    "orca_cc1101_2x4":       (28.0, 15.0, 1.27, _centered(15.0, 4), 5, "mit SMA-Buchse ca. 39 mm lang"),
+}
+
+
+def apply_body(c):
+    c = json.loads(json.dumps(c))  # Kopie, Original bleibt unveraendert
+    b = BODY.get(c["id"])
+    if not b:
+        return c
+    W, H, px, py, h, note = b
+    eps = 1e-6
+    cmin = math.ceil((0 - px) / P - eps); cmax = math.floor((W - px) / P + eps)
+    rmin = math.ceil((0 - py) / P - eps); rmax = math.floor((H - py) / P + eps)
+    for p in c["footprint"]["pads"]:
+        g = p["gridPosition"]
+        assert cmin <= g["col"] <= cmax and rmin <= g["row"] <= rmax, (c["id"], g)
+        g["col"] -= cmin; g["row"] -= rmin
+    span = {"col": cmax - cmin + 1, "row": rmax - rmin + 1}
+    # LochCAD zentriert spanHoles um die Pad-Bounding-Box (Funktion Nr im Bundle).
+    # Damit der Umriss asymmetrisch sitzt, markieren Hilfspads (X1, X2 ...) die fehlenden Kanten.
+    pads = c["footprint"]["pads"]
+    cols = [p["gridPosition"]["col"] for p in pads]; rows = [p["gridPosition"]["row"] for p in pads]
+    C1, R1 = span["col"] - 1, span["row"] - 1
+    miss = {"L": min(cols) > 0, "R": max(cols) < C1, "T": min(rows) > 0, "B": max(rows) < R1}
+    marks = []
+    for side, x in (("L", 0), ("R", C1)):
+        if miss[side]:
+            ys = [y for k, y in (("T", 0), ("B", R1)) if miss[k]] or [R1 // 2]
+            marks += [(x, y) for y in ys]
+    for side, y in (("T", 0), ("B", R1)):
+        if miss[side] and not (miss["L"] or miss["R"]):
+            marks.append((C1 // 2, y))
+    occupied = {(a, b) for a, b in zip(cols, rows)}
+    for i, (x, y) in enumerate(m for m in dict.fromkeys(marks) if m not in occupied):
+        pads.append({"number": f"X{i + 1}", "gridPosition": {"col": x, "row": y}, "shape": "circle"})
+    c["footprint"]["spanHoles"] = span
+    c["footprint"]["silkscreen"] = [{"type": "rectangle", "start": {"col": 0, "row": 0},
+                                      "end": {"col": span["col"] - 1, "row": span["row"] - 1}}]
+    de = lambda v: f"{v:g}".replace(".", ",")
+    txt = f"Modul {de(W)} x {de(H)} mm" + (f", H ca. {de(h)} mm" if h else "")
+    c["description"] = txt + (f"; {note}" if note else "") + "; X-Pads = nur Umrissmarken, nicht anschliessen | " + c["description"]
+    return c
+
+
+DROP = {"orca_esp32_38_narrow", "orca_esp32_doit_30", "orca_esp32c5_devkitc1"}
+
 def project():
     now = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     return {
@@ -216,7 +291,7 @@ def project():
                       "hierarchicalSheetInstances": []},
         "perfboard": {"boardType": "perfboard", "width": 64, "height": 39, "components": [], "connections": [],
                       "trackCuts": []},
-        "sheets": [], "componentLibrary": COMPONENTS, "netlist": {"nets": []}, "netColors": {},
+        "sheets": [], "componentLibrary": [apply_body(c) for c in COMPONENTS if c["id"] not in DROP], "netlist": {"nets": []}, "netColors": {},
     }
 
 
@@ -225,10 +300,10 @@ if __name__ == "__main__":
     with open(out, "w", encoding="utf-8") as f:
         json.dump(project(), f, ensure_ascii=False, indent=1)
     # Plausibilitaet
-    for c in COMPONENTS:
+    for c in project()["componentLibrary"]:
         pins = {p["number"] for p in c["symbol"]["pins"]}
-        pads = {p["number"] for p in c["footprint"]["pads"]}
+        pads = {p["number"] for p in c["footprint"]["pads"] if not p["number"].startswith("X")}
         assert pins == pads, c["id"]
-        assert len({(p["gridPosition"]["col"], p["gridPosition"]["row"]) for p in c["footprint"]["pads"]}) == len(pads), c["id"]
+        assert len({(p["gridPosition"]["col"], p["gridPosition"]["row"]) for p in c["footprint"]["pads"]}) == len(c["footprint"]["pads"]), c["id"]
         print(f'{c["id"]:28s} pins={len(pins):2d} span={c["footprint"]["spanHoles"]}')
     print("->", out)
