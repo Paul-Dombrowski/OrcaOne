@@ -94,8 +94,8 @@ Module gleich.
 
 - **Alle** Pin-Nummern und board-spezifischen Werte stehen **ausschließlich** in
   `firmware/src/config.h`. Nirgendwo sonst Pins fest eintippen.
-- Aktuelles Board: **ESP32 D1 R32**. Die Pins dort sind **noch zu verifizieren**
-  (siehe `docs/hardware/pinbelegung.md`). Board-Wechsel = nur `config.h` ändern.
+- Aktuelles Board: **ESP32-WROOM-32 DevKit** (30-Pin). Die Pins sind am Gerät
+  **verifiziert** (siehe `docs/hardware/pinbelegung.md`). Board-Wechsel = nur `config.h` ändern.
 
 ---
 

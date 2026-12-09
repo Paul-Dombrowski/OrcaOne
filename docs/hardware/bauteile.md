@@ -2,7 +2,7 @@
 
 | Bauteil | Typ | Funktion im Projekt | Modul |
 |---|---|---|---|
-| ESP32 DevKit | Mikrocontroller | zentrale Steuerung + WLAN-Access-Point | — |
+| ESP32-WROOM-32 DevKit | Mikrocontroller | zentrale Steuerung + WLAN-Access-Point | — |
 | PN532 | NFC/RFID-Modul (13,56 MHz) | Tags lesen, schreiben, klonen | `nfc` |
 | KY-022 | IR-Empfänger | IR-Signale aufnehmen | `ir` |
 | KY-005 / IR-LED | IR-Sender | IR-Signale senden | `ir` |

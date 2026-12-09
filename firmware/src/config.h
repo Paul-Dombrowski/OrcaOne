@@ -9,11 +9,10 @@
 // ============================================================================
 
 // ============================================================================
-//  ACHTUNG BOARD: ESP32 D1 R32 (Uno-Formfaktor).
-//  Die Pin-Nummern unten stammen noch vom 30-Pin-DevKit und sind fuer das
-//  D1 R32 NICHT verifiziert. Vor dem Hardware-Aufbau gegen die D1-R32-
-//  Pinbelegung pruefen (docs/hardware/pinbelegung.md). Board-Wechsel spaeter =
-//  nur Werte in DIESER Datei aendern, sonst nirgendwo.
+//  BOARD: ESP32-WROOM-32 DevKit (30-Pin).
+//  Die Pin-Nummern unten sind fuer dieses Board ausgelegt und am realen
+//  Geraet verifiziert (siehe docs/hardware/pinbelegung.md). Board-Wechsel
+//  spaeter = nur Werte in DIESER Datei aendern, sonst nirgendwo.
 // ============================================================================
 
 // ---- WLAN: der ESP32 macht einen eigenen Hotspot auf (kein Internet noetig) ----
@@ -115,11 +114,11 @@
 
 // ---- Micro-SD (Add-on, SPI, teilt Bus mit NRF24; eigener CS-Pin) ----
 // Vom Speicher-Dienst (storage/) genutzt. Muss ein ANDERER Pin sein als
-// PIN_NRF_CSN (5). Am D1 R32 vor dem Hardware-Aufbau verifizieren.
+// PIN_NRF_CSN (5). Am WROOM-32 DevKit verifiziert.
 #define PIN_SD_CS      16
 
 // ---- On-Board-LED (Test: blinkt, wenn Build + Flash funktionieren) ----
-// D1 R32: blaue LED an GPIO2.
+// WROOM-32 DevKit: On-Board-LED an GPIO2.
 #define PIN_LED_BUILTIN    2
 #define LED_BLINK_MS     500   // halbe Periode: 500 ms an, 500 ms aus
 

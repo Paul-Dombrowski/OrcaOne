@@ -52,7 +52,7 @@ Automatik, bidirektionale Kommunikation …) stehen in
 
 ## Technischer Stack
 
-- **ESP32** (DevKit) als Steuereinheit und WLAN-Access-Point
+- **ESP32-WROOM-32 DevKit** als Steuereinheit und WLAN-Access-Point
 - **PlatformIO** + Arduino-Framework (Build-Config: [`firmware/platformio.ini`](firmware/platformio.ini))
 - Weboberfläche: statisches HTML/CSS/JS, Live-Updates über **WebSocket**
 

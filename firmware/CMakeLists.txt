@@ -9,7 +9,7 @@
 #  alle Arduino-Bibliotheken unveraendert weiterlaufen.
 #
 #  Benutzung (im firmware/-Ordner, einmalig IDF 5.5 installiert):
-#    idf.py set-target esp32      # einmalig: Ziel-Chip = ESP32 (D1 R32)
+#    idf.py set-target esp32      # einmalig: Ziel-Chip = ESP32 (WROOM-32)
 #    idf.py build                 # kompilieren (laedt beim 1. Mal den Arduino-Core)
 #    idf.py -p <PORT> flash       # auf den ESP32 flashen
 #    idf.py -p <PORT> monitor     # Serial Monitor (beenden mit Strg+])

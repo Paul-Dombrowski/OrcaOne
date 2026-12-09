@@ -10,7 +10,7 @@ Abdeckung gegen adaptives Frequency-Hopping (AFH).
 
 ## Verkabelung Modul #2
 
-| NRF24 #2 | → ESP32 (D1 R32) | Konstante (`config.h`) | Hinweis |
+| NRF24 #2 | → ESP32 (WROOM-32 DevKit) | Konstante (`config.h`) | Hinweis |
 |---|---|---|---|
 | VCC  | **3,3 V** | — | **nicht 5 V!** gleiche 3,3-V-Schiene wie Modul #1 |
 | GND  | **GND**   | — | gemeinsame Masse |
@@ -40,8 +40,8 @@ paralleler SD-Zugriff.
 ## Pin-Caveat GPIO32/33
 
 Auf manchen ESP32-Boards liegt an GPIO32/33 ein 32,768-kHz-RTC-Quarz. Am
-D1 R32 sind 32/33 normalerweise frei auf den Headern — vor dem Aufbau kurz
-gegen die eigene Pinbelegung prüfen (keine `pinMode`-Belegung sonstwo).
+WROOM-32 DevKit sind 32/33 frei auf den Headern und als Output nutzbar
+(verifiziert; keine `pinMode`-Belegung sonstwo).
 
 ## Funktionsweise (Firmware)
 

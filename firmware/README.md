@@ -43,7 +43,7 @@ firmware/
 Alle Befehle im `firmware/`-Ordner, in der aktivierten ESP-IDF-Umgebung:
 
 ```
-idf.py set-target esp32      # einmalig: Ziel-Chip (ESP32 D1 R32 = klassischer ESP32)
+idf.py set-target esp32      # einmalig: Ziel-Chip (ESP32-WROOM-32 = klassischer ESP32)
 idf.py build                 # kompilieren; beim 1. Mal wird der Arduino-Core geladen
 idf.py -p <PORT> flash       # auf den ESP32 flashen (<PORT> z. B. COM5)
 idf.py -p <PORT> monitor     # Serial Monitor; beenden mit Strg+]

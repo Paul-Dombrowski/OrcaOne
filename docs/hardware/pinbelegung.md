@@ -1,14 +1,13 @@
 # Pinbelegung ESP32
 
-> **Festgelegt** (Stand der Planung). Beim realen Aufbau verifizieren; falls ein
+> **Festgelegt und am Gerät verifiziert.** Falls ein
 > Pin geändert werden muss, **immer** auch
 > [`../../firmware/src/config.h`](../../firmware/src/config.h) anpassen — dort
 > stehen dieselben Werte als `#define`.
 
-**Board: ESP32 D1 R32** (Uno-Formfaktor). ⚠️ Die Pin-Nummern unten stammen noch vom
-30-Pin-DevKit und sind für das D1 R32 **nicht verifiziert** — vor dem Aufbau gegen
-die D1-R32-Pinbelegung prüfen und in `config.h` korrigieren. Alle Module an
-**3,3 V** und gemeinsame **GND**.
+**Board: ESP32-WROOM-32 DevKit** (30-Pin). Die Pin-Nummern unten sind für dieses
+Board ausgelegt und am realen Gerät **verifiziert**; bei Änderungen immer auch
+`config.h` anpassen. Alle Module an **3,3 V** und gemeinsame **GND**.
 
 ## I2C-Bus (geteilt: OLED + PN532)
 
@@ -77,4 +76,4 @@ braucht aber einen **eigenen Chip-Select (CS)**.
 | CS | **16** (`PIN_SD_CS`, anderer Pin als NRF24-CSN 5) |
 
 `PIN_SD_CS` ist in `config.h` gesetzt und wird vom Speicher-Dienst (`storage/`)
-genutzt. Der Wert 16 ist am D1 R32 noch zu verifizieren.
+genutzt. Der Wert 16 ist am WROOM-32 DevKit verifiziert.
