@@ -1,0 +1,24 @@
+# ============================================================================
+#  sdkconfig.defaults - ESP-IDF-Grundeinstellungen fuer die OrcaOne-C5-Firmware
+# ----------------------------------------------------------------------------
+#  Wie bei firmware/: diese Datei gehoert ins Repo, die daraus erzeugte
+#  "sdkconfig" NICHT (jeder Rechner erzeugt sie selbst). Ziel-Chip wird NICHT
+#  hier gesetzt, sondern mit "idf.py set-target esp32c5".
+# ============================================================================
+
+# Nach dem Boot automatisch Arduinos setup()/loop() starten (src/main.cpp).
+CONFIG_AUTOSTART_ARDUINO=y
+
+# Arduino erwartet 1000 Hz Tickrate -> millis()/delay() millisekundengenau.
+CONFIG_FREERTOS_HZ=1000
+
+# Stack der Arduino-Loop-Task. WLAN-Scan/Promiscuous brauchen Platz.
+CONFIG_ARDUINO_LOOP_STACK_SIZE=16384
+
+# Flash-Groesse des C5-DevKits. ⚠️ An das konkrete C5-Board anpassen (oft 4 MB).
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
+
+# Image mit Arduino-Core + WLAN ist groesser als 1 MiB -> grosse Einzel-App-
+# Partition ohne OTA (wie beim WROOM-Build).
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y

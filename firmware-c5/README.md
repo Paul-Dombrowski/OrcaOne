@@ -1,8 +1,11 @@
 # firmware-c5/ — Die 5-GHz-Firmware für den ESP32-C5 (Co-Prozessor)
 
 > **Zweite, eigenständige Firmware** für einen **zweiten Chip** (ESP32-C5). Sie
-> läuft **nicht** auf dem WROOM und ist nicht Teil des `idf.py`-Builds unter
-> `firmware/`. Der WROOM spricht sie nur über UART an (Modul
+> läuft **nicht** auf dem WROOM. Es ist ein **eigenes ESP-IDF-Projekt** mit
+> **genau demselben Aufbau wie [`../firmware/`](../firmware/)** (Arduino-Core als
+> Komponente, `idf.py`-Build), nur für einen anderen Ziel-Chip und ohne
+> Display/SD/NFC/IR — getrennt vom WROOM-Build. Der WROOM spricht die C5-Firmware
+> nur über UART an (Modul
 > [`../firmware/src/modules/wifi5/`](../firmware/src/modules/wifi5/)).
 
 > ⚠️ **Platzierung noch zu bestätigen (ARBEITSWEISE.md §2-Fallback).** Eine
@@ -44,22 +47,42 @@ nicht. Beide mit 3,3-V-Logik — direkt verbindbar, kein Pegelwandler nötig.
 | `{"t":"sniff","on":1,"ch":36}` | Sniff gestartet/gestoppt + Kanal |
 | `{"t":"stat","ch":36,"pkts":1234}` | periodischer Paketzähler im Sniff |
 
+## Aufbau
+
+Gleiches Muster wie [`../firmware/`](../firmware/):
+
+```
+firmware-c5/
+├─ CMakeLists.txt       → ESP-IDF-Projektdefinition (project(orcaone_c5))
+├─ sdkconfig.defaults   → Grundeinstellungen (Arduino-Autostart, Partition …)
+├─ main/
+│  ├─ CMakeLists.txt    → bindet den Code aus ../src automatisch ein
+│  └─ idf_component.yml → Abhängigkeiten (arduino-esp32, ArduinoJson)
+└─ src/
+   └─ main.cpp          → setup()/loop() + UART-Protokoll zum WROOM
+```
+
 ## Bauen & Flashen
 
-Die C5-Firmware ist bewusst klein und als **Arduino-Sketch** gehalten — am
-einfachsten über die **Arduino IDE** oder `arduino-cli` auf den C5 flashen
-(getrennt vom WROOM-Build):
+**Dieselbe Toolchain wie beim WROOM** (ESP-IDF 5.5+, `idf.py`) — nur ein anderer
+Ziel-Chip. Alle Befehle im `firmware-c5/`-Ordner, in der aktivierten
+ESP-IDF-Umgebung:
 
 ```
-arduino-cli compile --fqbn esp32:esp32:esp32c5 orca_c5_sniffer
-arduino-cli upload  --fqbn esp32:esp32:esp32c5 -p <PORT> orca_c5_sniffer
+idf.py set-target esp32c5    # einmalig: Ziel-Chip = ESP32-C5 (Dual-Band)
+idf.py build                 # kompilieren (lädt beim 1. Mal den Arduino-Core)
+idf.py -p <PORT> flash       # auf den C5 flashen
+idf.py -p <PORT> monitor     # Serial Monitor (beenden mit Strg+])
 ```
+
+Kurzform: `idf.py -p <PORT> flash monitor`. Neue `.cpp` erst nach
+`idf.py reconfigure` sichtbar (wie bei `firmware/`).
 
 > **Zu verifizieren vor dem ersten Build:**
-> - **arduino-esp32-Version mit ESP32-C5-Support** (C5 ist erst frisch dabei);
->   ggf. die Boards-URL/Version in der Arduino IDE aktualisieren.
-> - Alternativ ESP-IDF 5.5+ mit `idf.py set-target esp32c5` — dann müsste der
->   Sketch in ein IDF-Projekt gewrappt werden (wie unter `firmware/`).
+> - **ESP32-C5-Support** der gepinnten Versionen (`main/idf_component.yml`):
+>   ESP-IDF 5.5+ **und** eine `arduino-esp32`-Version, die den C5 kennt (der C5
+>   ist erst frisch dabei) — sonst neuere Version eintragen.
+> - **Flash-Größe** in `sdkconfig.defaults` ans konkrete C5-Board anpassen.
 
 ## Bekannter Stolperstein: 5-GHz-Sniffer-Frame-Typ
 
@@ -67,7 +90,7 @@ Auf dem C5 wurde gemeldet (Mai 2026), dass im Promiscuous-Callback der
 **gemeldete Frame-Typ auf 5-GHz-Kanälen nicht stimmt**. Workaround im Code:
 mit `WIFI_PROMIS_FILTER_MASK_ALL` alles durchlassen und den Frame-Typ **selbst**
 aus dem 802.11-Frame-Control-Feld parsen (nicht auf `type` aus dem Callback
-verlassen). Siehe `// TODO BUG` im Sketch.
+verlassen). Siehe `// TODO BUG` in `src/main.cpp`.
 
 ## Recht
 

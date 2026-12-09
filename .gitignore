@@ -4,6 +4,12 @@ firmware/sdkconfig
 firmware/sdkconfig.old
 firmware/managed_components/
 
+# ESP-IDF Build-Artefakte der C5-Firmware (zweiter Chip, eigenes Projekt)
+firmware-c5/build/
+firmware-c5/sdkconfig
+firmware-c5/sdkconfig.old
+firmware-c5/managed_components/
+
 # IDE
 .vscode/
 .idea/

@@ -1,10 +1,11 @@
 // ============================================================================
-//  orca_c5_sniffer - 5-GHz-Firmware fuer den ESP32-C5 (Co-Prozessor von OrcaOne)
+//  main.cpp - 5-GHz-Firmware fuer den ESP32-C5 (Co-Prozessor von OrcaOne)
 // ----------------------------------------------------------------------------
-//  Laeuft auf dem ESP32-C5 (NICHT auf dem WROOM). Macht die 5-GHz-Aufgaben und
-//  spricht per UART mit dem WROOM-Modul "wifi5". Protokoll + Verkabelung:
-//  firmware-c5/README.md. Dies ist ein GERUEST - die mit TODO markierten Stellen
-//  gehoeren von der Gruppe fertig umgesetzt/verifiziert.
+//  Laeuft auf dem ESP32-C5 (NICHT auf dem WROOM). Einstiegspunkt dieses eigenen
+//  ESP-IDF-Projekts (firmware-c5/). Macht die 5-GHz-Aufgaben und spricht per
+//  UART mit dem WROOM-Modul "wifi5". Protokoll + Verkabelung: ../README.md.
+//  Dies ist ein GERUEST - die mit TODO markierten Stellen gehoeren von der
+//  Gruppe fertig umgesetzt/verifiziert.
 //
 //  WROOM -> C5 (Text):  PING | SCAN | SNIFF <kanal> | STOP
 //  C5 -> WROOM (JSON):  {"t":"pong"} / {"t":"net",...} / {"t":"scan_done",...}
@@ -12,6 +13,7 @@
 // ============================================================================
 #include <Arduino.h>
 #include <WiFi.h>
+#include <ArduinoJson.h>
 #include "esp_wifi.h"
 
 // ---- UART zum WROOM ----
@@ -30,6 +32,13 @@ static uint16_t g_channel  = 0;
 static volatile uint32_t g_pkts = 0;     // vom Promiscuous-Callback hochgezaehlt
 static uint32_t g_lastStat = 0;
 static String   g_rx;                    // Zeilenpuffer der UART-Eingaben
+
+// Eine JSON-Nachricht als Zeile an den WROOM senden (ArduinoJson escaped z. B.
+// Sonderzeichen in SSIDs korrekt).
+static void emit(JsonDocument& doc) {
+  serializeJson(doc, Link);
+  Link.println();
+}
 
 // ---- Promiscuous-Callback: zaehlt Pakete ----
 static void snifferCb(void* buf, wifi_promiscuous_pkt_type_t type) {
@@ -60,13 +69,22 @@ static void startSniff(int ch) {
   g_channel = ch;
   g_pkts = 0;
   g_sniffing = true;
-  Link.printf("{\"t\":\"sniff\",\"on\":1,\"ch\":%d}\n", ch);
+
+  JsonDocument d;
+  d["t"] = "sniff";
+  d["on"] = 1;
+  d["ch"] = ch;
+  emit(d);
 }
 
 static void stopSniff() {
   esp_wifi_set_promiscuous(false);
   g_sniffing = false;
-  Link.println("{\"t\":\"sniff\",\"on\":0}");
+
+  JsonDocument d;
+  d["t"] = "sniff";
+  d["on"] = 0;
+  emit(d);
 }
 
 static void doScan() {
@@ -78,18 +96,25 @@ static void doScan() {
   // enthalten sind (C5 ist Dual-Band).
   int n = WiFi.scanNetworks();
   for (int i = 0; i < n; i++) {
-    // RSSI/SSID je Netz als eigene Zeile. Anfuehrungszeichen in SSIDs sind hier
-    // nicht escaped (Geruest) - TODO: SSID JSON-sicher ausgeben.
-    Link.printf("{\"t\":\"net\",\"ssid\":\"%s\",\"ch\":%d,\"rssi\":%d}\n",
-                WiFi.SSID(i).c_str(), WiFi.channel(i), WiFi.RSSI(i));
+    JsonDocument d;
+    d["t"] = "net";
+    d["ssid"] = WiFi.SSID(i);   // ArduinoJson escaped Sonderzeichen korrekt
+    d["ch"] = WiFi.channel(i);
+    d["rssi"] = WiFi.RSSI(i);
+    emit(d);
   }
-  Link.printf("{\"t\":\"scan_done\",\"n\":%d}\n", n);
+  JsonDocument done;
+  done["t"] = "scan_done";
+  done["n"] = n;
+  emit(done);
   WiFi.scanDelete();
 }
 
 static void handleCommand(const String& cmd) {
   if (cmd == "PING") {
-    Link.println("{\"t\":\"pong\"}");
+    JsonDocument d;
+    d["t"] = "pong";
+    emit(d);
   } else if (cmd == "SCAN") {
     doScan();
   } else if (cmd.startsWith("SNIFF")) {
@@ -110,7 +135,9 @@ void setup() {
   WiFi.disconnect();
   // Direkt ein Lebenszeichen schicken, damit der WROOM das Modul schnell als
   // "aktiv" erkennt (er wartet in begin() auf die erste gueltige Zeile).
-  Link.println("{\"t\":\"pong\"}");
+  JsonDocument d;
+  d["t"] = "pong";
+  emit(d);
 }
 
 void loop() {
@@ -133,7 +160,10 @@ void loop() {
   // Im Sniff-Modus regelmaessig den Paketzaehler melden.
   if (g_sniffing && (millis() - g_lastStat) >= STAT_INTERVAL_MS) {
     g_lastStat = millis();
-    Link.printf("{\"t\":\"stat\",\"ch\":%u,\"pkts\":%u}\n",
-                (unsigned)g_channel, (unsigned)g_pkts);
+    JsonDocument d;
+    d["t"] = "stat";
+    d["ch"] = g_channel;
+    d["pkts"] = g_pkts;
+    emit(d);
   }
 }

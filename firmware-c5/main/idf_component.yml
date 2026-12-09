@@ -1,0 +1,18 @@
+# ============================================================================
+#  idf_component.yml - Fremd-Abhaengigkeiten der C5-Firmware
+# ----------------------------------------------------------------------------
+#  idf.py laedt diese beim Build nach firmware-c5/managed_components/ (nicht im
+#  Repo). Bewusst minimal: der C5 macht nur 5-GHz-Scan/Sniff, kein Display/SD.
+# ============================================================================
+dependencies:
+  # ⚠️ ESP32-C5 braucht ESP-IDF 5.5+ UND eine arduino-esp32-Version mit
+  # C5-Support. Die unten gepinnte Reihe ist dieselbe wie beim WROOM-Build -
+  # vor dem ersten Build pruefen, dass sie den C5 unterstuetzt (sonst neuere
+  # Version/Boards-URL verwenden).
+  idf: ">=5.5,<5.6"
+
+  # Arduino-Core -> Arduino.h, setup()/loop(), WiFi.
+  espressif/arduino-esp32: "~3.3.0"
+
+  # JSON-Ausgabe der Antwortzeilen an den WROOM (gleiche Lib wie firmware/).
+  bblanchon/arduinojson: "~7.4.3"
