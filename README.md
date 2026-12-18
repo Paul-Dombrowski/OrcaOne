@@ -5,7 +5,7 @@ Ein tragbares Gerät im Stil eines Flipper Zero: lokal bedienbar über Drehgeber
 OLED-Menü und zusätzlich fernsteuerbar über eine Weboberfläche am Smartphone
 (WLAN, ohne Internetzugang).
 
-> Abgabe & Präsentation: **11.11.2026**
+> Abgabe & Präsentation: **15.01.2027** (verlängerte Frist; Erstpräsentation am 11.11.2026 erfolgt)
 
 ---
 
